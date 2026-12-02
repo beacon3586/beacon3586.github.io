@@ -1,0 +1,1093 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大瓜热门大瓜必看大瓜_娱乐圈爆料合集_吃瓜榜单与热议话题</title>
+<meta name="description" content="每日大瓜热门大瓜必看大瓜，汇总娱乐圈最新爆料、热点事件与社区热议。这里提供每日瓜单、深度解析、类型分类、吃瓜FAQ与用户评论，适合关注明星动态和网络热点的吃瓜群众。">
+<meta name="keywords" content="娱乐圈爆料,吃瓜榜单,明星热点,网络热议,热点事件解析">
+<style>
+:root{
+  --bg:#0f1014;
+  --bg-soft:#16181f;
+  --panel:#1c1f28;
+  --panel-2:#232733;
+  --line:#2e3341;
+  --line-soft:#262a35;
+  --text:#eceef4;
+  --text-2:#b6bccb;
+  --text-3:#8a91a3;
+  --brand:#ff5a7a;
+  --brand-2:#ffb648;
+  --brand-3:#7a7bff;
+  --ok:#4fd1a5;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --header-h:64px;
+  --notice-h:38px;
+  --maxw:1320px;
+  --gap:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:15px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35}
+p{margin:0 0 12px}
+ul,ol{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+
+/* ============ sticky notice + header ============ */
+.sticky-wrap{position:sticky;top:0;z-index:60}
+.notice{
+  height:var(--notice-h);
+  background:linear-gradient(90deg,#ff5a7a,#ff8a5a 55%,#ffb648);
+  color:#1b0d12;
+  font-size:13px;
+  font-weight:600;
+  display:flex;align-items:center;
+}
+.notice .inner{max-width:var(--maxw);margin:0 auto;width:100%;padding:0 20px;display:flex;align-items:center;gap:14px;overflow:hidden}
+.notice .badge{
+  background:#1b0d12;color:#ffd7a8;font-size:11px;font-weight:700;
+  padding:2px 8px;border-radius:20px;letter-spacing:.5px;flex:none;
+}
+.notice .ticker{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice .ticker b{font-weight:800}
+.notice .more{margin-left:auto;flex:none;font-size:12px;border-bottom:1px solid rgba(27,13,18,.4)}
+header.site{
+  height:var(--header-h);
+  background:rgba(15,16,20,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{
+  max-width:var(--maxw);margin:0 auto;height:100%;padding:0 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:conic-gradient(from 210deg,#ff5a7a,#ffb648,#7a7bff,#ff5a7a);
+  display:grid;place-items:center;position:relative;
+}
+.logo-mark svg{width:22px;height:22px}
+.logo-text{font-size:18px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.logo-text em{font-style:normal;color:var(--brand)}
+nav.main{display:flex;gap:4px;align-items:center;flex:1;min-width:0;overflow:auto;scrollbar-width:none}
+nav.main::-webkit-scrollbar{display:none}
+nav.main a{
+  font-size:14px;color:var(--text-2);padding:7px 11px;border-radius:8px;white-space:nowrap;
+  transition:.18s;
+}
+nav.main a:hover{color:#fff;background:var(--panel-2)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{display:flex;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:0 4px 0 10px;height:36px}
+.search-box input{
+  background:transparent;border:0;color:var(--text);width:132px;font-size:13px;padding:0;outline:none;
+}
+.search-box input::placeholder{color:var(--text-3)}
+.search-box button{
+  background:var(--brand);border:0;color:#fff;border-radius:6px;height:26px;padding:0 10px;font-size:12px;cursor:pointer;font-weight:600;
+}
+.btn-ghost{
+  height:36px;display:inline-flex;align-items:center;gap:6px;padding:0 14px;border-radius:9px;
+  border:1px solid var(--line);color:var(--text-2);font-size:13px;background:var(--panel);cursor:pointer;
+}
+.btn-ghost:hover{color:#fff;border-color:var(--brand)}
+
+/* ============ hero ============ */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line-soft);background:
+  radial-gradient(900px 380px at 12% -10%,rgba(255,90,122,.20),transparent 70%),
+  radial-gradient(700px 320px at 88% 0%,rgba(122,123,255,.18),transparent 70%),
+  var(--bg-soft);}
+.hero-in{max-width:var(--maxw);margin:0 auto;padding:44px 20px 46px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--brand-2);letter-spacing:1px;margin-bottom:14px}
+.hero-kicker i{width:22px;height:2px;background:var(--brand-2);display:inline-block;border-radius:2px}
+.hero h1{font-size:clamp(30px,4.4vw,50px);font-weight:900;letter-spacing:1px;line-height:1.18;margin-bottom:16px}
+.hero h1 span{background:linear-gradient(92deg,#ff5a7a,#ffb648);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-desc{font-size:15.5px;color:var(--text-2);max-width:560px;margin-bottom:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 22px;border-radius:11px;
+  background:linear-gradient(96deg,#ff5a7a,#ff8a5a);color:#fff;font-weight:700;font-size:14.5px;
+  box-shadow:0 8px 22px rgba(255,90,122,.32);
+}
+.btn-primary:hover{filter:brightness(1.06)}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:11px;
+  border:1px solid var(--line);color:var(--text-2);font-weight:600;font-size:14.5px;background:rgba(255,255,255,.02)
+}
+.btn-outline:hover{color:#fff;border-color:var(--brand-2)}
+.hero-stats{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:22px;font-weight:800;color:#fff}
+.hero-stats div span{font-size:12.5px;color:var(--text-3)}
+.hero-art{position:relative;height:340px}
+.hero-card{
+  position:absolute;border-radius:16px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:var(--panel);
+}
+.hero-card img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.hero-card.c1{width:56%;height:78%;left:0;top:0;transform:rotate(-3deg);z-index:2}
+.hero-card.c2{width:50%;height:62%;right:0;top:12%;transform:rotate(4deg);z-index:3}
+.hero-card.c3{width:42%;height:44%;left:26%;bottom:0;transform:rotate(1deg);z-index:4}
+.hero-card .tag{
+  position:absolute;left:10px;bottom:10px;background:rgba(10,10,14,.78);backdrop-filter:blur(4px);
+  border:1px solid rgba(255,255,255,.14);color:#fff;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:20px;
+}
+.hero-badge{
+  position:absolute;right:-6px;top:-6px;z-index:5;background:var(--brand-2);color:#241403;
+  font-size:11.5px;font-weight:800;padding:5px 11px;border-radius:20px;transform:rotate(6deg);
+  box-shadow:0 6px 16px rgba(255,182,72,.4);
+}
+
+/* ============ layout ============ */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:30px 20px 60px;
+  display:grid;grid-template-columns:186px minmax(0,1fr) 268px;gap:var(--gap);
+  align-items:start;
+}
+aside.left,aside.right{position:sticky;top:calc(var(--header-h) + var(--notice-h) + 18px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:16px;
+}
+.panel + .panel{margin-top:16px}
+.panel-title{
+  font-size:13px;font-weight:800;letter-spacing:1px;color:var(--text-3);text-transform:uppercase;
+  display:flex;align-items:center;gap:8px;margin-bottom:12px;
+}
+.panel-title::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--brand)}
+.channel-nav a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 10px;border-radius:8px;font-size:13.5px;color:var(--text-2);transition:.16s;
+}
+.channel-nav a:hover{background:var(--panel-2);color:#fff}
+.channel-nav a .cnt{font-size:11px;color:var(--text-3);background:var(--bg);padding:1px 7px;border-radius:20px;border:1px solid var(--line-soft)}
+.channel-nav a.active{background:linear-gradient(90deg,rgba(255,90,122,.18),transparent);color:#fff;border-left:2px solid var(--brand);padding-left:8px}
+
+.main-col{min-width:0}
+section.block{margin-bottom:34px;scroll-margin-top:calc(var(--header-h) + var(--notice-h) + 18px)}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.block-head h2{font-size:21px;font-weight:800;letter-spacing:.4px;display:flex;align-items:center;gap:10px}
+.block-head h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(255,90,122,.16)}
+.block-head .sub{font-size:13px;color:var(--text-3)}
+.block-head a.more{font-size:13px;color:var(--brand-2);border-bottom:1px dashed rgba(255,182,72,.45);padding-bottom:1px}
+.block-head a.more:hover{color:#fff;border-color:#fff}
+
+/* overview */
+.overview{
+  background:linear-gradient(160deg,var(--panel),var(--bg-soft));
+  border:1px solid var(--line-soft);border-radius:var(--radius);padding:24px 26px;
+}
+.overview p{color:var(--text-2);font-size:14.8px;line-height:1.85}
+.overview p:last-child{margin-bottom:0}
+.overview strong{color:#fff}
+.overview .kw{color:var(--brand-2);font-weight:700}
+
+/* filter chips */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{
+  border:1px solid var(--line);background:var(--panel);color:var(--text-2);
+  font-size:13px;padding:6px 14px;border-radius:20px;cursor:pointer;transition:.16s;
+}
+.chip:hover{color:#fff;border-color:var(--brand)}
+.chip.active{background:linear-gradient(96deg,#ff5a7a,#ff8a5a);border-color:transparent;color:#fff;font-weight:700}
+
+/* cards grid */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{border-color:rgba(255,90,122,.5);transform:translateY(-2px);box-shadow:var(--shadow)}
+.card .cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--bg)}
+.card .cover img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.card:hover .cover img{transform:scale(1.05)}
+.card .cover .type{
+  position:absolute;left:9px;top:9px;background:rgba(10,10,14,.8);backdrop-filter:blur(4px);
+  color:#ffd7a8;font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;border:1px solid rgba(255,255,255,.12);
+}
+.card .cover .heat{
+  position:absolute;right:9px;bottom:9px;background:rgba(255,90,122,.9);color:#fff;
+  font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;
+}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:15.5px;font-weight:800;margin-bottom:7px;color:#fff}
+.card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:9px}
+.card .tags span{font-size:11px;color:var(--text-3);background:var(--bg);border:1px solid var(--line-soft);padding:1px 8px;border-radius:20px}
+.card .desc{font-size:13.2px;color:var(--text-2);line-height:1.68;flex:1;margin-bottom:10px}
+.card .meta{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line-soft);padding-top:9px}
+.card .meta .score{color:var(--brand-2);font-weight:800;font-size:13px}
+.empty-tip{
+  display:none;padding:26px;text-align:center;color:var(--text-3);font-size:14px;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--panel);
+}
+.empty-tip.show{display:block}
+
+/* update list */
+.updates{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.update-row{
+  display:flex;align-items:center;gap:14px;padding:13px 18px;border-bottom:1px solid var(--line-soft);
+  transition:.16s;
+}
+.update-row:last-child{border-bottom:0}
+.update-row:hover{background:var(--panel-2)}
+.update-row .time{
+  flex:none;font-size:11.5px;font-weight:700;color:var(--brand-2);background:rgba(255,182,72,.1);
+  border:1px solid rgba(255,182,72,.24);padding:3px 9px;border-radius:6px;min-width:64px;text-align:center;
+}
+.update-row .txt{flex:1;min-width:0;font-size:13.8px}
+.update-row .txt b{color:#fff;font-weight:700}
+.update-row .txt span{color:var(--text-3);font-size:13px}
+.update-row .live{flex:none;font-size:11px;color:var(--ok);border:1px solid rgba(79,209,165,.35);background:rgba(79,209,165,.1);padding:2px 8px;border-radius:20px}
+
+/* categories */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
+  padding:14px 14px 13px;transition:.18s;display:block;
+}
+.cat:hover{border-color:rgba(122,123,255,.55);background:var(--panel-2);transform:translateY(-2px)}
+.cat b{display:block;font-size:14.5px;color:#fff;margin-bottom:4px}
+.cat small{font-size:11.8px;color:var(--text-3);line-height:1.5;display:block}
+
+/* deep analysis */
+.article{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:26px 28px;
+}
+.article h3{font-size:16.5px;font-weight:800;color:#fff;margin:22px 0 10px;padding-left:12px;position:relative}
+.article h3:first-child{margin-top:0}
+.article h3::before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:3px;border-radius:2px;background:linear-gradient(180deg,#ff5a7a,#ffb648)}
+.article p{color:var(--text-2);font-size:14.6px;line-height:1.88}
+.article ul{margin:0 0 14px}
+.article ul li{position:relative;padding-left:18px;color:var(--text-2);font-size:14.4px;line-height:1.8;margin-bottom:6px}
+.article ul li::before{content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:2px;background:var(--brand)}
+.article ul li b{color:#fff}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:18px;position:relative;
+}
+.step .num{
+  font-size:26px;font-weight:900;line-height:1;color:transparent;
+  -webkit-text-stroke:1.5px rgba(255,90,122,.7);margin-bottom:10px;
+}
+.step b{display:block;font-size:14.6px;color:#fff;margin-bottom:6px}
+.step p{font-size:13.2px;color:var(--text-2);margin:0;line-height:1.7}
+
+/* faq */
+.faq{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:15px 20px;font-size:14.6px;font-weight:700;color:#fff;
+  display:flex;align-items:center;gap:10px;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"Q";flex:none;width:20px;height:20px;border-radius:6px;background:rgba(255,90,122,.16);
+  color:var(--brand);font-size:11.5px;font-weight:900;display:grid;place-items:center;
+}
+.faq summary::after{content:"+";margin-left:auto;color:var(--text-3);font-size:18px;font-weight:400}
+.faq details[open] summary::after{content:"−";color:var(--brand)}
+.faq .ans{padding:0 20px 16px 50px;color:var(--text-2);font-size:13.8px;line-height:1.8}
+
+/* comments */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius-sm);padding:13px 15px;
+  display:flex;gap:11px;
+}
+.avatar{
+  flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  font-size:13px;font-weight:800;color:#fff;
+}
+.cmt .c-body{min-width:0;flex:1}
+.cmt .c-top{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.cmt .nick{font-size:13px;font-weight:700;color:#fff}
+.cmt .ctime{font-size:11px;color:var(--text-3)}
+.cmt p{font-size:13.2px;color:var(--text-2);margin:0;line-height:1.66}
+
+/* news */
+.news-list{display:grid;gap:14px}
+.news-item{
+  display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:12px;transition:.18s;
+}
+.news-item:hover{border-color:rgba(255,182,72,.4)}
+.news-item img{width:150px;height:100px;object-fit:cover;border-radius:9px}
+.news-item h4{font-size:15px;font-weight:800;color:#fff;margin-bottom:5px}
+.news-item .date{font-size:11.5px;color:var(--brand-2);margin-bottom:5px;font-weight:600}
+.news-item p{font-size:13.2px;color:var(--text-2);margin:0;line-height:1.65}
+
+/* recommend tags */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px}
+.tag-index a{
+  border:1px solid var(--line);background:var(--panel);color:var(--text-2);
+  font-size:13px;padding:7px 14px;border-radius:9px;transition:.16s;
+}
+.tag-index a:hover{color:#fff;border-color:var(--brand);background:var(--panel-2)}
+.tag-index a b{color:var(--brand-2);font-weight:700}
+
+/* ranking */
+.rank{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.rank-row{display:flex;align-items:center;gap:12px;padding:11px 16px;border-bottom:1px solid var(--line-soft)}
+.rank-row:last-child{border-bottom:0}
+.rank-row .no{
+  flex:none;width:22px;height:22px;border-radius:6px;display:grid;place-items:center;
+  font-size:12px;font-weight:900;background:var(--bg);color:var(--text-3);border:1px solid var(--line-soft);
+}
+.rank-row:nth-child(1) .no{background:linear-gradient(135deg,#ff5a7a,#ff8a5a);color:#fff;border-color:transparent}
+.rank-row:nth-child(2) .no{background:rgba(255,182,72,.18);color:var(--brand-2);border-color:rgba(255,182,72,.35)}
+.rank-row:nth-child(3) .no{background:rgba(122,123,255,.18);color:#b9baff;border-color:rgba(122,123,255,.35)}
+.rank-row .rname{flex:1;min-width:0;font-size:13.6px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rank-row .rtag{font-size:11px;color:var(--text-3);flex:none}
+.rank-row .rval{font-size:12px;color:var(--brand);font-weight:800;flex:none;width:52px;text-align:right}
+
+/* right sidebar */
+.hot-list li a{display:block;padding:9px 0;border-bottom:1px dashed var(--line-soft);transition:.15s}
+.hot-list li:last-child a{border-bottom:0}
+.hot-list li a:hover .t{color:var(--brand-2)}
+.hot-list .t{font-size:13.4px;color:var(--text-2);margin-bottom:3px;line-height:1.5}
+.hot-list .m{font-size:11.5px;color:var(--text-3);display:flex;gap:8px}
+.hot-list .m b{color:var(--brand);font-weight:700}
+.side-tags{display:flex;flex-wrap:wrap;gap:7px}
+.side-tags a{font-size:12px;color:var(--text-2);background:var(--bg);border:1px solid var(--line-soft);padding:4px 10px;border-radius:20px}
+.side-tags a:hover{color:#fff;border-color:var(--brand)}
+.side-note{font-size:12.5px;color:var(--text-3);line-height:1.75}
+.side-note b{color:var(--text-2)}
+
+/* footer */
+footer.site{background:var(--bg-soft);border-top:1px solid var(--line);margin-top:20px}
+.foot-in{max-width:var(--maxw);margin:0 auto;padding:42px 20px 26px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.foot-brand .logo{margin-bottom:14px}
+.foot-brand p{font-size:13.2px;color:var(--text-3);line-height:1.8;max-width:300px}
+.foot-col h5{font-size:13px;font-weight:800;color:#fff;margin-bottom:12px;letter-spacing:.5px}
+.foot-col a{display:block;font-size:13px;color:var(--text-3);padding:4px 0}
+.foot-col a:hover{color:var(--brand-2)}
+.foot-bottom{max-width:var(--maxw);margin:0 auto;padding:16px 20px 30px;border-top:1px solid var(--line-soft);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--text-3)}
+
+/* responsive */
+@media (max-width:1180px){
+  .layout{grid-template-columns:172px minmax(0,1fr);}
+  aside.right{display:none}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;gap:26px;padding:34px 20px}
+  .hero-art{height:260px;max-width:520px}
+  .layout{grid-template-columns:1fr;padding-top:22px}
+  aside.left{position:static;order:0}
+  aside.left .panel{padding:12px}
+  .channel-nav{display:flex;gap:8px;overflow:auto;scrollbar-width:none;padding-bottom:2px}
+  .channel-nav::-webkit-scrollbar{display:none}
+  .channel-nav a{flex:none;border:1px solid var(--line-soft);background:var(--bg);white-space:nowrap;font-size:13px;padding:6px 12px}
+  .channel-nav a .cnt{display:none}
+  .channel-nav a.active{border-left:1px solid var(--brand);border-color:var(--brand);background:rgba(255,90,122,.14);padding-left:12px}
+  .steps{grid-template-columns:1fr}
+  .foot-in{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--header-h:58px;--notice-h:36px}
+  .header-in{padding:0 14px;gap:12px}
+  .logo-text{font-size:16px}
+  nav.main{display:none}
+  .search-box{display:none}
+  .layout{padding:18px 14px 44px}
+  .hero-in{padding:28px 14px 32px}
+  .hero-art{height:210px}
+  .cards{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .comments{grid-template-columns:1fr}
+  .news-item{grid-template-columns:100px minmax(0,1fr);gap:12px}
+  .news-item img{width:100px;height:80px}
+  .article{padding:20px 18px}
+  .overview{padding:20px 18px}
+  .foot-in{grid-template-columns:1fr;gap:24px;padding:32px 14px 20px}
+  .foot-bottom{padding:14px 14px 26px}
+  .update-row{gap:10px;padding:12px 14px;flex-wrap:wrap}
+  .update-row .txt{flex-basis:100%;order:3}
+  .block-head h2{font-size:18.5px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="notice" role="region" aria-label="站内公告">
+    <div class="inner">
+      <span class="badge">今日瓜讯</span>
+      <span class="ticker">本周新增 <b>12 条</b> 爆料档案 · 周深巡回彩排花絮 · 《长夜灯塔》第 8 集争议镜头 · 冬季档 10 部新剧定档</span>
+      <a class="more" href="#updates">查看更新 &rsaquo;</a>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="header-in">
+      <a class="logo" href="#top" aria-label="每日大瓜热门大瓜必看大瓜 首页">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 14.5c2.2 0 3.2-2 4.6-4.6C9.8 7 11.2 5 13.8 5c3 0 5.2 2.4 5.2 5.6 0 3.6-2.5 6.4-6 6.4-1.6 0-2.8-.5-3.8-1.3" stroke="#1b0d12" stroke-width="2.1" stroke-linecap="round"/>
+            <circle cx="16.4" cy="9.4" r="1.3" fill="#1b0d12"/>
+          </svg>
+        </span>
+        <span class="logo-text">每日大瓜<em>·</em>热门</span>
+      </a>
+      <nav class="main" aria-label="主题导航">
+        <a href="#overview">领域概览</a>
+        <a href="#picks">精选瓜单</a>
+        <a href="#updates">最新动态</a>
+        <a href="#cats">分类入口</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">吃瓜指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#comments">瓜友评论</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box" role="search">
+          <input id="q" type="search" placeholder="搜瓜名 / 明星 / 事件" aria-label="站内内容搜索">
+          <button id="qbtn" type="button">搜索</button>
+        </div>
+        <a class="btn-ghost" href="#picks">今日瓜单</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-in">
+      <div>
+        <div class="hero-kicker"><i></i>2026 年 11 月 29 日 · 今日瓜单已更新</div>
+        <h1>每日大瓜热门大瓜必看大瓜</h1>
+        <p class="hero-desc">从剧集争议镜头到综艺路透，从演唱会彩排花絮到品牌代言变动，把一天里真正值得点开的热点挑出来，附上来龙去脉与判断依据。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#picks">看今日精选瓜单 →</a>
+          <a class="btn-outline" href="#updates">最新 12 条动态</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>本周新增档案</span></div>
+          <div><strong>9</strong><span>垂直频道</span></div>
+          <div><strong>1,860+</strong><span>条瓜友评论</span></div>
+          <div><strong>每日 3 更</strong><span>早间 / 午后 / 晚间</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="hero-badge">今晚 20:00 直播</span>
+        <figure class="hero-card c1" style="margin:0">
+          <img src="https://picsum.photos/seed/meiri-dagua-hero01/400/600" width="400" height="600" alt="《长夜灯塔》第 8 集争议镜头剧照" loading="lazy">
+          <span class="tag">长夜灯塔 · 剧集</span>
+        </figure>
+        <figure class="hero-card c2" style="margin:0">
+          <img src="https://picsum.photos/seed/meiri-dagua-hero02/400/300" width="400" height="300" alt="周深巡回演唱会彩排花絮现场" loading="lazy">
+          <span class="tag">巡演彩排</span>
+        </figure>
+        <figure class="hero-card c3" style="margin:0">
+          <img src="https://picsum.photos/seed/meiri-dagua-hero03/400/300" width="400" height="300" alt="综艺《周末开麦》路透录制现场" loading="lazy">
+          <span class="tag">综艺路透</span>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <div class="layout">
+
+    <!-- LEFT CHANNEL -->
+    <aside class="left">
+      <div class="panel">
+        <div class="panel-title">频道索引</div>
+        <nav class="channel-nav" aria-label="频道分类">
+          <a class="active" href="#picks">剧集瓜 <span class="cnt">28</span></a>
+          <a href="#picks">综艺瓜 <span class="cnt">21</span></a>
+          <a href="#picks">演唱会 <span class="cnt">17</span></a>
+          <a href="#picks">代言商务 <span class="cnt">14</span></a>
+          <a href="#news">影视定档 <span class="cnt">12</span></a>
+          <a href="#news">品牌联动 <span class="cnt">9</span></a>
+          <a href="#comments">粉丝社区 <span class="cnt">36</span></a>
+          <a href="#deep">舆情复盘 <span class="cnt">11</span></a>
+          <a href="#rank">热榜速览 <span class="cnt">20</span></a>
+        </nav>
+      </div>
+      <div class="panel">
+        <div class="panel-title">今日值班</div>
+        <p class="side-note"><b>早班 07:30</b> 剧集争议镜头核对<br><b>午后 13:00</b> 综艺路透跟进<br><b>晚间 20:00</b> 巡演直播连麦</p>
+      </div>
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main-col">
+
+      <!-- 1 领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2><span class="dot"></span>这个圈子在聊什么</h2>
+          <span class="sub">约 420 字 · 领域概览</span>
+        </div>
+        <div class="overview">
+          <p>“每日大瓜”指向的是一类高度垂直的内容：<strong>围绕影视剧、综艺、演唱会与艺人商务的即时热点</strong>。它不等同于纯粹的八卦传闻，真正被反复讨论的条目通常有可核对的公开物料——剧集正片片段、节目录制路透、官方海报、品牌官宣微博、票务平台公告。判断一条瓜值不值得看，第一步是看它有没有落在这些公开信息上。</p>
+          <p>当前值得关注的方向大致有四块。<strong>剧集侧</strong>集中在争议镜头、番位排序与结局改编，《长夜灯塔》第 8 集的分镜讨论就是典型；<strong>综艺侧</strong>以录制路透和嘉宾化学反应为主，《周末开麦》第二季的常驻阵容调整引发了不少对比；<strong>演出侧</strong>看巡演彩排花絮、加场公告与抢票规则变化，周深本轮巡演的实名制细则更新被讨论最多；<strong>商务侧</strong>则是代言续约、联名上新与品牌活动站位。</p>
+          <p>把这些方向串起来的，是<span class="kw">每日大瓜热门大瓜必看大瓜</span>的筛选逻辑：优先选择有物料支撑、时间线清晰、且能延伸出类型比较的条目，而不是只留下情绪。吃瓜的乐趣在于追线，追线的价值在于能分辨哪些是确有其事，哪些只是剪辑与转述的产物。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选推荐 -->
+      <section class="block" id="picks">
+        <div class="block-head">
+          <h2><span class="dot"></span>今日精选瓜单</h2>
+          <span class="sub">12 条里有 6 条带官方物料</span>
+          <a class="more" href="#updates">全部更新 →</a>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="按类型筛选瓜单">
+          <button class="chip active" data-f="all" type="button">全部</button>
+          <button class="chip" data-f="剧集" type="button">剧集</button>
+          <button class="chip" data-f="综艺" type="button">综艺</button>
+          <button class="chip" data-f="演出" type="button">演出</button>
+          <button class="chip" data-f="商务" type="button">商务</button>
+        </div>
+        <div class="cards" id="cardGrid">
+
+          <article class="card" data-type="剧集">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/changye-dengta08/400/300" width="400" height="300" alt="《长夜灯塔》第 8 集争议镜头剧照" loading="lazy">
+              <span class="type">剧集</span><span class="heat">热度 98</span>
+            </div>
+            <div class="body">
+              <h3>《长夜灯塔》第 8 集争议镜头</h3>
+              <div class="tags"><span>悬疑</span><span>分镜讨论</span><span>结局改编</span></div>
+              <p class="desc">第 8 集 32 分钟处的长镜头被指与原著分镜顺序不一致，导演组在花絮中给出了另一种解释，讨论集中在改编尺度而非演技。</p>
+              <div class="meta"><span>11-29 更新</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="综艺">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/zhoumo-kaomai-s2/400/300" width="400" height="300" alt="综艺《周末开麦》第二季录制路透" loading="lazy">
+              <span class="type">综艺</span><span class="heat">热度 94</span>
+            </div>
+            <div class="body">
+              <h3>《周末开麦》第二季常驻换血</h3>
+              <div class="tags"><span>脱口秀</span><span>阵容调整</span><span>录制路透</span></div>
+              <p class="desc">第二季常驻从 6 人调整为 5 人，新加入的两位编剧背景嘉宾在首期录制里承担了大部分即兴段落，观众评价两极。</p>
+              <div class="meta"><span>11-28 更新</span><span class="score">8.1</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="演出">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/zhoushen-xunyan-cp/400/300" width="400" height="300" alt="周深巡回演唱会彩排花絮" loading="lazy">
+              <span class="type">演出</span><span class="heat">热度 96</span>
+            </div>
+            <div class="body">
+              <h3>周深巡演彩排花絮与加场</h3>
+              <div class="tags"><span>演唱会</span><span>实名制</span><span>加场公告</span></div>
+              <p class="desc">彩排花絮放出三段未公开曲目片段，主办方同步公布杭州站加场，实名制购票细则新增了转赠限制条款。</p>
+              <div class="meta"><span>11-29 更新</span><span class="score">9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="商务">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/daiyan-xuyue-brand/400/300" width="400" height="300" alt="品牌代言续约官宣海报" loading="lazy">
+              <span class="type">商务</span><span class="heat">热度 88</span>
+            </div>
+            <div class="body">
+              <h3>某护肤品牌与艺人续约三年</h3>
+              <div class="tags"><span>代言续约</span><span>联名上新</span><span>官宣海报</span></div>
+              <p class="desc">品牌方发布续约海报并预告 12 月联名礼盒，产品线从面部护理扩展到身体线，是本次续约里最实在的变动。</p>
+              <div class="meta"><span>11-28 更新</span><span class="score">7.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="剧集">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/winter-drama-list/400/300" width="400" height="300" alt="冬季档十部新剧定档海报墙" loading="lazy">
+              <span class="type">剧集</span><span class="heat">热度 91</span>
+            </div>
+            <div class="body">
+              <h3>冬季档 10 部新剧定档</h3>
+              <div class="tags"><span>定档</span><span>古装</span><span>都市</span></div>
+              <p class="desc">十部剧集中在 12 月 3 日至 12 月 18 日上线，古装占四部、都市情感三部，其中两部为积压两年的项目。</p>
+              <div class="meta"><span>11-27 更新</span><span class="score">8.3</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="综艺">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/band-summer-live/400/300" width="400" height="300" alt="乐队竞演综艺舞台现场" loading="lazy">
+              <span class="type">综艺</span><span class="heat">热度 86</span>
+            </div>
+            <div class="body">
+              <h3>乐队竞演综艺半决赛赛制调整</h3>
+              <div class="tags"><span>乐队</span><span>赛制</span><span>现场投票</span></div>
+              <p class="desc">半决赛取消观众复活票，改为乐队互投加权，赛制改动让两支改编型乐队处境明显变难。</p>
+              <div class="meta"><span>11-27 更新</span><span class="score">8.0</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="演出">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/yinyuejie-lineup/400/300" width="400" height="300" alt="音乐节阵容官宣海报" loading="lazy">
+              <span class="type">演出</span><span class="heat">热度 84</span>
+            </div>
+            <div class="body">
+              <h3>跨年音乐节阵容官宣</h3>
+              <div class="tags"><span>音乐节</span><span>阵容</span><span>跨年</span></div>
+              <p class="desc">首批阵容公布 18 组，独立乐队与说唱各占三成，主办方同时公布分舞台时间表与退票规则。</p>
+              <div class="meta"><span>11-26 更新</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="商务">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/lianming-coffee-cup/400/300" width="400" height="300" alt="影视联名咖啡杯周边产品" loading="lazy">
+              <span class="type">商务</span><span class="heat">热度 82</span>
+            </div>
+            <div class="body">
+              <h3>影视 IP 联名咖啡周边上线</h3>
+              <div class="tags"><span>联名</span><span>周边</span><span>限量发售</span></div>
+              <p class="desc">联名杯套与徽章分三批发售，首批发售 40 分钟售罄，二手溢价情况成为讨论焦点。</p>
+              <div class="meta"><span>11-26 更新</span><span class="score">7.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="剧集">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/guzhuang-fanwei/400/300" width="400" height="300" alt="古装剧番位排序讨论配图" loading="lazy">
+              <span class="type">剧集</span><span class="heat">热度 89</span>
+            </div>
+            <div class="body">
+              <h3>古装剧《雁回时》番位争议</h3>
+              <div class="tags"><span>古装</span><span>番位</span><span>海报排序</span></div>
+              <p class="desc">双人海报的左右排序与片头字幕顺序不一致，剧方尚未回应，粉丝对比了三版物料的署名方式。</p>
+              <div class="meta"><span>11-25 更新</span><span class="score">8.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="综艺">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/qinzifen-variety/400/300" width="400" height="300" alt="亲子类综艺录制现场" loading="lazy">
+              <span class="type">综艺</span><span class="heat">热度 80</span>
+            </div>
+            <div class="body">
+              <h3>亲子综艺《一起长大》第三季</h3>
+              <div class="tags"><span>亲子</span><span>慢综艺</span><span>常驻家庭</span></div>
+              <p class="desc">第三季把录制地换到北方小城，常驻家庭保留两组、新增两组，节奏比前两季慢一档。</p>
+              <div class="meta"><span>11-25 更新</span><span class="score">7.8</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="演出">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/huajuci-theater/400/300" width="400" height="300" alt="话剧巡演剧场舞台" loading="lazy">
+              <span class="type">演出</span><span class="heat">热度 77</span>
+            </div>
+            <div class="body">
+              <h3>话剧《雾中来信》巡演加场</h3>
+              <div class="tags"><span>话剧</span><span>巡演</span><span>加场</span></div>
+              <p class="desc">因首轮开票售罄，主办方追加四场工作日晚场，卡司轮换表同步公开，两组主演各演两场。</p>
+              <div class="meta"><span>11-24 更新</span><span class="score">8.5</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-type="商务">
+            <div class="cover">
+              <img src="https://picsum.photos/seed/yundong-brand-event/400/300" width="400" height="300" alt="运动品牌发布会现场站位图" loading="lazy">
+              <span class="type">商务</span><span class="heat">热度 79</span>
+            </div>
+            <div class="body">
+              <h3>运动品牌秋冬发布会站位</h3>
+              <div class="tags"><span>发布会</span><span>站位</span><span>代言矩阵</span></div>
+              <p class="desc">发布会合影站位与代言层级一致，但两位新签约艺人的位置高于资历更长的代言人，引发解读。</p>
+              <div class="meta"><span>11-24 更新</span><span class="score">7.4</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="empty-tip" id="emptyTip">没有找到匹配的瓜条目，试试切换其他类型或清空搜索词。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2><span class="dot"></span>最新更新 · 今日动态</h2>
+          <span class="sub">8 条 · 按时间倒序</span>
+        </div>
+        <div class="updates">
+          <div class="update-row"><span class="time">20:10</span><span class="txt"><b>周深巡演杭州站加场</b> <span>主办方公布 12 月 14 日加场，实名制转赠限制同步生效。</span></span><span class="live">直播中</span></div>
+          <div class="update-row"><span class="time">18:42</span><span class="txt"><b>《长夜灯塔》第 8 集花絮上线</b> <span>导演组回应争议镜头，解释分镜顺序的取舍。</span></span></div>
+          <div class="update-row"><span class="time">17:05</span><span class="txt"><b>冬季档定档表更新</b> <span>《雪落长安》提前至 12 月 3 日，与《归途列车》同周对打。</span></span></div>
+          <div class="update-row"><span class="time">15:30</span><span class="txt"><b>《周末开麦》第二季首期录制结束</b> <span>常驻阵容确定为 5 人，即兴环节占比提高。</span></span></div>
+          <div class="update-row"><span class="time">13:16</span><span class="txt"><b>护肤品牌续约海报发布</b> <span>联名礼盒 12 月 5 日开启预售，产品线扩展到身体护理。</span></span></div>
+          <div class="update-row"><span class="time">11:48</span><span class="txt"><b>跨年音乐节首批阵容公布</b> <span>18 组艺人，分舞台时间表与退票规则同日发布。</span></span></div>
+          <div class="update-row"><span class="time">09:52</span><span class="txt"><b>《雁回时》第三版海报释出</b> <span>署名顺序与片头字幕仍不一致，剧方暂未回应。</span></span></div>
+          <div class="update-row"><span class="time">08:20</span><span class="txt"><b>话剧《雾中来信》加场开票</b> <span>四场工作日晚场，卡司轮换表已公开。</span></span></div>
+        </div>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="cats">
+        <div class="block-head">
+          <h2><span class="dot"></span>按类型找瓜</h2>
+          <span class="sub">8 个垂类入口</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="#picks"><b>剧集争议</b><small>争议镜头、番位、结局改编</small></a>
+          <a class="cat" href="#picks"><b>综艺路透</b><small>录制阵容、赛制调整</small></a>
+          <a class="cat" href="#picks"><b>演唱会</b><small>彩排花絮、加场与购票</small></a>
+          <a class="cat" href="#picks"><b>代言商务</b><small>续约、联名、站位解读</small></a>
+          <a class="cat" href="#news"><b>影视定档</b><small>开播时间、平台与排播</small></a>
+          <a class="cat" href="#news"><b>品牌联动</b><small>周边发售、溢价讨论</small></a>
+          <a class="cat" href="#deep"><b>舆情复盘</b><small>时间线与物料核对</small></a>
+          <a class="cat" href="#rank"><b>热榜速览</b><small>今日讨论量前 20</small></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2><span class="dot"></span>深度解析：怎么分辨真瓜与剪辑瓜</h2>
+          <span class="sub">约 480 字 · 主体阅读区</span>
+        </div>
+        <div class="article">
+          <h3>一、先看物料层级，再看情绪强度</h3>
+          <p>同一件事在不同层级的物料里呈现完全不同。正片片段、官方海报、票务公告属于第一层，几乎可以直接采信；录制路透、现场观众描述属于第二层，细节容易失真；截图转述与匿名投稿属于第三层，只能当线索。判断一条<span class="kw">热门大瓜</span>，先问它落在哪一层，而不是先看转发量。</p>
+          <h3>二、三类常见瓜的差异</h3>
+          <ul>
+            <li><b>剧集瓜</b>多由正片引发，验证成本最低。像《长夜灯塔》第 8 集的分镜讨论，直接对照原著章节与花絮即可判断争议是否成立。</li>
+            <li><b>综艺瓜</b>依赖录制现场，信息缺口最大。《周末开麦》常驻换血的路透传了三版阵容，最终确定的 5 人版本与最初版本差两人。</li>
+            <li><b>商务瓜</b>看官宣节奏。代言续约、联名上新都有固定发布链路，海报排序与文案层级往往比“内部消息”更可靠。</li>
+          </ul>
+          <h3>三、时间线是最有效的过滤工具</h3>
+          <p>把事件按小时排开，很多矛盾会自己消解。以《雁回时》番位争议为例，三版海报分别在 11 月 21 日、24 日、25 日释出，署名顺序变化有明确节点，讨论里流传的“临时改番”说法在时间线上找不到对应动作。反过来，如果一个说法始终没有对应的时间节点与物料出处，它就还停留在传闻阶段。</p>
+          <h3>四、判断改编类争议的两个维度</h3>
+          <p>一是改编是否改变了人物动机，二是是否改变了因果链。只改台词与场景顺序，通常属于表达选择；一旦动机被替换，原著读者的反弹就会集中出现。这也是为什么<span class="kw">必看大瓜</span>里剧集类条目更容易形成长期讨论——它有可反复对照的文本。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2><span class="dot"></span>吃瓜顺序与投入判断</h2>
+          <span class="sub">三步走 · 少踩空</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="num">01</div>
+            <b>先挑有物料的类型</b>
+            <p>时间有限时优先看剧集与演出类，正片、花絮、票务公告都在公开渠道，十分钟能核完。综艺类留到有官方预告再看。</p>
+          </div>
+          <div class="step">
+            <div class="num">02</div>
+            <b>用时间线判断值不值得追</b>
+            <p>一件事如果三天内没有新物料，热度基本见顶。反过来，像巡演加场这种有明确后续节点的，值得持续跟到开票。</p>
+          </div>
+          <div class="step">
+            <div class="num">03</div>
+            <b>同类条目横向比一比</b>
+            <p>把《长夜灯塔》与同档期悬疑剧的分镜讨论放在一起看，能更快看出哪些是通病、哪些是这一部独有的问题。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2><span class="dot"></span>吃瓜常见问答</h2>
+          <span class="sub">6 个高频搜索问题</span>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>剧集类争议一般多久会有官方回应？</summary>
+            <div class="ans">通常在三到七个工作日内。像《长夜灯塔》第 8 集这类分镜争议，剧方多通过花絮或导演采访间接回应，很少单独发声明。超过一周没有物料补充，基本可以按“不再回应”处理。</div>
+          </details>
+          <details>
+            <summary>综艺路透和最终播出内容差多少？</summary>
+            <div class="ans">差异主要来自剪辑与补录。阵容类信息偏差较小，赛制与结果类偏差较大。《周末开麦》第二季的路透阵容传了三版，最终确定 5 人，与最初版本差两人，说明录制阶段仍有调整空间。</div>
+          </details>
+          <details>
+            <summary>番位争议到底看海报还是看片头字幕？</summary>
+            <div class="ans">以片头字幕与官方合同披露为准，海报排序更多是宣发选择。《雁回时》三版海报顺序不一致，但片头字幕始终未变，讨论里“临时改番”的说法缺少对应节点。</div>
+          </details>
+          <details>
+            <summary>第一次关注这类内容，从哪类条目开始比较好？</summary>
+            <div class="ans">建议从演出类入手。演唱会加场、音乐节阵容、话剧巡演都有票务平台公告，信息完整、验证快，熟悉判断节奏后再看剧集与商务类会更轻松。</div>
+          </details>
+          <details>
+            <summary>代言续约和联名上新，哪个更值得关注？</summary>
+            <div class="ans">续约看的是长期合作稳定性，联名看的是短期产品动作。护肤品牌三年续约属于前者，联名礼盒 12 月 5 日预售属于后者。前者影响后续资源，后者影响当下购买决策。</div>
+          </details>
+          <details>
+            <summary>怎么判断一条热门大瓜是不是剪辑出来的？</summary>
+            <div class="ans">找原始素材的完整版本。争议镜头如果只在二次剪辑里出现，且找不到正片时间点，可信度就要打折。反过来，能定位到具体集数、具体分钟数的讨论，通常有真实依据。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2><span class="dot"></span>瓜友评论</h2>
+          <span class="sub">14 条 · 精选自社区</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><span class="avatar" style="background:#ff5a7a">柠</span><div class="c-body"><div class="c-top"><span class="nick">柠檬不加冰</span><span class="ctime">20:22</span></div><p>《长夜灯塔》那段我反复看了三遍，分镜顺序确实和原著不一样，但情绪更顺，算是有效改编。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#7a7bff">晚</span><div class="c-body"><div class="c-top"><span class="nick">晚风过站</span><span class="ctime">20:05</span></div><p>周深加场这个消息来得太突然，实名制转赠限制一出，黄牛基本没戏了，这点好评。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#ffb648">橘</span><div class="c-body"><div class="c-top"><span class="nick">橘子汽水味</span><span class="ctime">19:41</span></div><p>《周末开麦》换人有点可惜，原来的六人化学反应很稳，新阵容还得看首期播出效果。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#4fd1a5">山</span><div class="c-body"><div class="c-top"><span class="nick">山间有雾</span><span class="ctime">19:18</span></div><p>冬季档十部剧挤在一起，古装四部真的会互相分流，我打算先看《雪落长安》前两集再决定。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#ff8a5a">阿</span><div class="c-body"><div class="c-top"><span class="nick">阿柚不吃柚</span><span class="ctime">18:50</span></div><p>护肤品牌续约三年挺稳的，联名礼盒从面部扩到身体线，这个动向比海报本身有信息量。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#7a7bff">夜</span><div class="c-body"><div class="c-top"><span class="nick">夜航船长</span><span class="ctime">18:12</span></div><p>《雁回时》三版海报我截图对比了，顺序确实变了，但片头字幕没动，说改番有点夸张。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#ff5a7a">小</span><div class="c-body"><div class="c-top"><span class="nick">小满今天看剧</span><span class="ctime">17:36</span></div><p>乐队综艺改赛制之后，改编型乐队明显吃亏，互投加权对原创乐队更友好，赛制设计值得聊。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#ffb648">沉</span><div class="c-body"><div class="c-top"><span class="nick">沉默的番茄</span><span class="ctime">16:58</span></div><p>跨年音乐节首批阵容公布得太早，退票规则写得挺清楚，这点比很多节展规范。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#4fd1a5">青</span><div class="c-body"><div class="c-top"><span class="nick">青梅煮酒</span><span class="ctime">16:20</span></div><p>话剧《雾中来信》加场四场全是工作日晚上，外地观众基本没法去，卡司轮换表倒是很透明。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#ff8a5a">大</span><div class="c-body"><div class="c-top"><span class="nick">大橘为重</span><span class="ctime">15:44</span></div><p>联名咖啡杯套首批四十分钟售罄，二手溢价翻两倍，这个热度比剧本身还高。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#7a7bff">一</span><div class="c-body"><div class="c-top"><span class="nick">一只柯基</span><span class="ctime">15:02</span></div><p>运动品牌那个站位解读有点过度，发布会合影本来就按代言层级排，两位新人站前面也可能只是身高安排。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#ff5a7a">苏</span><div class="c-body"><div class="c-top"><span class="nick">苏打气泡</span><span class="ctime">14:28</span></div><p>亲子综艺换到北方小城之后节奏慢了不少，第三季更适合边做家务边看，不用一直盯屏幕。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#4fd1a5">春</span><div class="c-body"><div class="c-top"><span class="nick">春分之后</span><span class="ctime">13:50</span></div><p>《归途列车》和《雪落长安》同周对打，平台排播有点挤，观众其实更希望错开两周。</p></div></div>
+          <div class="cmt"><span class="avatar" style="background:#ffb648">慢</span><div class="c-body"><div class="c-top"><span class="nick">慢慢来比较快</span><span class="ctime">12:36</span></div><p>看完深度解析那部分才注意到分镜顺序的差异，之前只当是剪辑问题，长知识了。</p></div></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2><span class="dot"></span>相关资讯</h2>
+          <span class="sub">6 条 · 近一周</span>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-dingdang-winter/600/400" width="600" height="400" alt="冬季档定档表更新资讯配图" loading="lazy">
+            <div>
+              <div class="date">2026-11-29</div>
+              <h4>冬季档定档表更新：《雪落长安》提前一周</h4>
+              <p>平台调整排播，《雪落长安》从 12 月 10 日提前至 12 月 3 日，与《归途列车》同周上线，古装赛道竞争加剧。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-zhoushen-addshow/600/400" width="600" height="400" alt="巡演加场公告资讯配图" loading="lazy">
+            <div>
+              <div class="date">2026-11-29</div>
+              <h4>周深巡演杭州站加场，实名制细则更新</h4>
+              <p>新增 12 月 14 日一场，购票细则加入转赠次数限制，主办方表示将加强入场核验。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-kaomai-recast/600/400" width="600" height="400" alt="综艺阵容调整资讯配图" loading="lazy">
+            <div>
+              <div class="date">2026-11-28</div>
+              <h4>《周末开麦》第二季阵容确定，常驻缩至 5 人</h4>
+              <p>首期录制结束，常驻从 6 人调整为 5 人，即兴段落比例提升，播出时间待定。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-fanwei-poster/600/400" width="600" height="400" alt="古装剧海报署名讨论配图" loading="lazy">
+            <div>
+              <div class="date">2026-11-27</div>
+              <h4>《雁回时》三版海报署名顺序不一引发讨论</h4>
+              <p>三版物料分别在 21 日、24 日、25 日释出，片头字幕未作调整，剧方暂未回应。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-yinyuejie-lineup/600/400" width="600" height="400" alt="音乐节阵容公布资讯配图" loading="lazy">
+            <div>
+              <div class="date">2026-11-26</div>
+              <h4>跨年音乐节首批阵容公布，退票规则同步上线</h4>
+              <p>18 组艺人分三日演出，主办方公布分舞台时间表与阶梯退票规则，早鸟票 12 月 1 日开售。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/news-lianming-soldout/600/400" width="600" height="400" alt="联名周边售罄资讯配图" loading="lazy">
+            <div>
+              <div class="date">2026-11-25</div>
+              <h4>影视 IP 联名咖啡周边首批售罄，二手溢价明显</h4>
+              <p>首批杯套与徽章 40 分钟售罄，第二批定于 12 月 2 日，品牌方提示以官方渠道为准。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-head">
+          <h2><span class="dot"></span>延伸方向</h2>
+          <span class="sub">6 个可继续追的线索</span>
+        </div>
+        <div class="tag-index">
+          <a href="#picks"><b>悬疑剧</b> 改编尺度对照</a>
+          <a href="#picks"><b>脱口秀综艺</b> 赛制演变</a>
+          <a href="#picks"><b>巡演购票</b> 实名制细则比较</a>
+          <a href="#news"><b>古装定档</b> 同周对打排播</a>
+          <a href="#comments"><b>番位讨论</b> 海报与字幕差异</a>
+          <a href="#deep"><b>舆情时间线</b> 物料层级判断</a>
+        </div>
+      </section>
+
+      <!-- 11 补充板块：热榜 -->
+      <section class="block" id="rank">
+        <div class="block-head">
+          <h2><span class="dot"></span>今日讨论量前 8</h2>
+          <span class="sub">按社区提及次数统计</span>
+        </div>
+        <div class="rank">
+          <div class="rank-row"><span class="no">1</span><span class="rname">周深巡演杭州站加场</span><span class="rtag">演出</span><span class="rval">12.8k</span></div>
+          <div class="rank-row"><span class="no">2</span><span class="rname">《长夜灯塔》第 8 集争议镜头</span><span class="rtag">剧集</span><span class="rval">11.2k</span></div>
+          <div class="rank-row"><span class="no">3</span><span class="rname">《周末开麦》第二季阵容换血</span><span class="rtag">综艺</span><span class="rval">9.6k</span></div>
+          <div class="rank-row"><span class="no">4</span><span class="rname">冬季档 10 部新剧定档</span><span class="rtag">定档</span><span class="rval">8.4k</span></div>
+          <div class="rank-row"><span class="no">5</span><span class="rname">《雁回时》三版海报署名</span><span class="rtag">剧集</span><span class="rval">7.9k</span></div>
+          <div class="rank-row"><span class="no">6</span><span class="rname">护肤品牌三年续约与联名礼盒</span><span class="rtag">商务</span><span class="rval">6.5k</span></div>
+          <div class="rank-row"><span class="no">7</span><span class="rname">跨年音乐节首批阵容</span><span class="rtag">演出</span><span class="rval">5.8k</span></div>
+          <div class="rank-row"><span class="no">8</span><span class="rname">乐队竞演半决赛赛制调整</span><span class="rtag">综艺</span><span class="rval">4.7k</span></div>
+        </div>
+      </section>
+
+    </div><!-- /main-col -->
+
+    <!-- RIGHT SIDEBAR -->
+    <aside class="right">
+      <div class="panel">
+        <div class="panel-title">今晚 20:00 直播</div>
+        <p class="side-note"><b>巡演加场与实名制细则</b><br>连麦聊购票转赠限制、座位分布与抢票节奏，评论区同步收集问题。</p>
+        <a class="btn-ghost" href="#updates" style="margin-top:10px;width:100%;justify-content:center">查看动态</a>
+      </div>
+      <div class="panel">
+        <div class="panel-title">热榜速览</div>
+        <ul class="hot-list">
+          <li><a href="#picks"><div class="t">周深巡演杭州站加场</div><div class="m"><b>12.8k</b><span>演出</span></div></a></li>
+          <li><a href="#picks"><div class="t">《长夜灯塔》第 8 集分镜</div><div class="m"><b>11.2k</b><span>剧集</span></div></a></li>
+          <li><a href="#picks"><div class="t">《周末开麦》常驻换血</div><div class="m"><b>9.6k</b><span>综艺</span></div></a></li>
+          <li><a href="#picks"><div class="t">冬季档十部新剧定档</div><div class="m"><b>8.4k</b><span>定档</span></div></a></li>
+          <li><a href="#picks"><div class="t">《雁回时》三版海报</div><div class="m"><b>7.9k</b><span>剧集</span></div></a></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="panel-title">热门标签</div>
+        <div class="side-tags">
+          <a href="#picks">争议镜头</a>
+          <a href="#picks">番位</a>
+          <a href="#picks">加场</a>
+          <a href="#picks">实名制</a>
+          <a href="#picks">续约</a>
+          <a href="#picks">联名</a>
+          <a href="#news">定档</a>
+          <a href="#news">退票规则</a>
+          <a href="#deep">物料层级</a>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-title">数据说明</div>
+        <p class="side-note">讨论量取自社区公开提及次数，按小时聚合；评分来自用户打分中位数。榜单每 2 小时刷新一次。</p>
+      </div>
+    </aside>
+
+  </div><!-- /layout -->
+</main>
+
+<footer class="site">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <div class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 14.5c2.2 0 3.2-2 4.6-4.6C9.8 7 11.2 5 13.8 5c3 0 5.2 2.4 5.2 5.6 0 3.6-2.5 6.4-6 6.4-1.6 0-2.8-.5-3.8-1.3" stroke="#1b0d12" stroke-width="2.1" stroke-linecap="round"/>
+            <circle cx="16.4" cy="9.4" r="1.3" fill="#1b0d12"/>
+          </svg>
+        </span>
+        <span class="logo-text">每日大瓜<em>·</em>热门</span>
+      </div>
+      <p>聚焦影视、综艺、演出与商务的即时热点，用物料层级和时间线把一天的瓜理清楚，帮你在有限时间里挑出真正值得点开的条目。</p>
+    </div>
+    <div class="foot-col">
+      <h5>内容频道</h5>
+      <a href="#picks">剧集争议</a>
+      <a href="#picks">综艺路透</a>
+      <a href="#picks">演唱会</a>
+      <a href="#picks">代言商务</a>
+    </div>
+    <div class="foot-col">
+      <h5>深度与工具</h5>
+      <a href="#deep">舆情复盘</a>
+      <a href="#guide">吃瓜顺序</a>
+      <a href="#faq">常见问答</a>
+      <a href="#rank">今日热榜</a>
+    </div>
+    <div class="foot-col">
+      <h5>社区</h5>
+      <a href="#comments">瓜友评论</a>
+      <a href="#news">相关资讯</a>
+      <a href="#related">延伸方向</a>
+      <a href="#updates">最新动态</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 每日大瓜热门大瓜必看大瓜 · 内容为社区聚合与示例条目，事实以官方公开物料为准。</span>
+    <span>讨论量与评分为站内统计口径，不构成任何商业建议。</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var tip = document.getElementById('emptyTip');
+  var input = document.getElementById('q');
+  var qbtn = document.getElementById('qbtn');
+  var currentType = 'all';
+  var currentQuery = '';
+
+  function apply(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = currentType === 'all' || card.getAttribute('data-type') === currentType;
+      var text = card.textContent.toLowerCase();
+      var queryOk = !currentQuery || text.indexOf(currentQuery) !== -1;
+      var ok = typeOk && queryOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    tip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentType = chip.getAttribute('data-f');
+      apply();
+    });
+  });
+
+  function runSearch(){
+    currentQuery = (input.value || '').trim().toLowerCase();
+    apply();
+  }
+  if(qbtn){ qbtn.addEventListener('click', runSearch); }
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+    });
+    input.addEventListener('input', function(){
+      if(input.value === ''){ currentQuery = ''; apply(); }
+    });
+  }
+})();
+</script>
+
+</body>
+                                                       </html>
